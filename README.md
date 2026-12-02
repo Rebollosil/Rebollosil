@@ -1,5 +1,5 @@
 # Hola, soy Silvina Rebollo 👋
-### AI Automation Engineer · Analista Funcional IT · Backend Developer
+### AI Automation Specialist · Analista Funcional IT · Backend Developer
 
 Analista de Sistemas (promedio 8,48) y estudiante avanzada de la **Licenciatura en Tecnologías Digitales** en la **Universidad de la Ciudad Autónoma de Buenos Aires (UdelaCiudad)** (1 materia pendiente). Combino arquitectura backend, automatización con Inteligencia Artificial y diseño de APIs con más de 20 años de experiencia en análisis funcional, gestión operativa y datos estadísticos/GIS.
 
